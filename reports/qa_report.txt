@@ -1,0 +1,39 @@
+AI Response Evaluation Dataset QA Report
+=======================================
+
+Input file: C:\Users\User\Desktop\ai-response-evaluation-qa\data\evaluation_dataset.csv
+Total rows checked: 60
+Valid rows: 60
+Invalid rows: 0
+
+Column Check
+------------
+Missing columns: None
+Extra columns: None
+
+Issue Type Distribution
+-----------------------
+accuracy_error: 22
+language_quality_issue: 10
+missing_information: 8
+instruction_not_followed: 7
+formatting_error: 5
+bad_json_structure: 4
+hallucination: 2
+unclear_response: 2
+
+Category Distribution
+---------------------
+cricket/sports explanation: 12
+Nepali-English translation: 12
+JSON formatting tasks: 12
+IELTS/education content: 12
+general AI assistant response evaluation: 12
+
+Data Quality Errors
+-------------------
+No data quality errors found.
+
+QA Summary
+----------
+Dataset passed all validation checks.
